@@ -1,0 +1,3 @@
+https://github.com/ZHO-ZHO-ZHO/ComfyUI-BRIA_AI-RMBG
+https://www.reddit.com/r/StableDiffusion/comments/1akyabn/new_background_removal_in_comfyui/
+https://github.com/yondonfu/ComfyUI-Background-Edit
